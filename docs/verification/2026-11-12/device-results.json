@@ -1,0 +1,11 @@
+{
+  "acceptance": {
+    "outline_and_autosave": true,
+    "catalog_and_offer_assignment": true,
+    "complete_room_budget_and_csv": true,
+    "duplication_undo_redo_updates_budget": true,
+    "native_portrait_landscape": true,
+    "anonymous_recipient_and_revocation": true,
+    "reopen_real_local_project": true
+  }
+}

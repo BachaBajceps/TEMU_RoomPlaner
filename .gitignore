@@ -1,0 +1,50 @@
+# Editor and operating-system files
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+.DS_Store
+
+# Flutter tooling and generated output
+.dart_tool/
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+.widget_preview/
+.build/
+.buildlog/
+.history/
+/build/
+/coverage/
+**/doc/api/
+*.class
+*.log
+app.*.symbols
+app.*.map.json
+
+# Local Android SDK, emulators and generated build variants
+.android-sdk-local/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Sharing-service data and Python bytecode
+/server/data/
+__pycache__/
+*.pyc
+
+# Local Firebase configuration and Android build state
+/android/app/google-services.json
+/android/.kotlin/
+
+# Separate video repository and working files for presentations
+/video/
+/presentation/*
+!/presentation/Room-Planner-demo-2-min.mp4
+!/presentation/Room-Planner-pokaz-aplikacji.pptx
+!/presentation/concept_2026-11-09/
+/presentation/concept_2026-11-09/*
+!/presentation/concept_2026-11-09/output/
+/presentation/concept_2026-11-09/output/*
+!/presentation/concept_2026-11-09/output/Room_Planner_prezentacja_6_slajdow.pptx

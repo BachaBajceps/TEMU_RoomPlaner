@@ -1,0 +1,20 @@
+{
+  "render_performance": {
+    "build_mode": "profile",
+    "scene": "8 bundled models, room 8 x 8 m, full camera orbit",
+    "logical_canvas": [
+      390,
+      550
+    ],
+    "render_pixels": [
+      585,
+      825
+    ],
+    "samples": 32,
+    "average_ms": 32.533874999999995,
+    "p95_ms": 48.428,
+    "worker_frames_per_second": 30.737193156363947,
+    "worker_meets_30fps_budget": true,
+    "scope": "compute + isolate transfer + image decode; not end-to-end presented frames or physical phone certification"
+  }
+}
